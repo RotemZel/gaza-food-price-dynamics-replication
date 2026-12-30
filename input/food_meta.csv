@@ -1,0 +1,11 @@
+category,wfp,fpma,commodity,origin,global_commodity
+cereals and tubers,Bread,Bread (white),bread,local,wheat
+"meat, fish and eggs",Chicken meat,Chicken meat,chicken_meat,local,
+milk and dairy,Milk (pasteurized),"Milk (pasteurized, imported)",milk,imported,
+oil and fats,Oil (olive),Olive Oil,olive_oil,local,
+cereals and tubers,Rice (long grain),"Rice (long grain, imported)",rice_long,imported,rice
+cereals and tubers,"Rice (small grain, imported)","Rice (short grain, imported)",rice_small,imported,rice
+cereals and tubers,Semolina,Semolina (imported),semolina,imported,wheat
+miscellaneous food,Sugar,"Sugar (white, imported)",sugar,imported,sugar
+cereals and tubers,Wheat flour,"Wheat (flour, imported)",wheat_flour,imported,wheat
+miscellaneous food,Sugar (white),"Sugar (white, imported)",sugar,imported,sugar

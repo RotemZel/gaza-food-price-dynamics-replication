@@ -1,0 +1,1001 @@
+uuid,market_name,commodity_name,measure_unit_label,date,price_value,price_value_real,price_value_dollar
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2026-10-01,12.1,9.4,3.92
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2026-09-01,11.55,8.96,3.81
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2026-08-01,12.12,9.36,4.05
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2026-07-01,12.17,9.46,4.01
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2026-06-01,12.06,9.4,4.11
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2026-05-01,12.04,9.39,4.14
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2026-04-01,12.04,9.36,3.99
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2026-03-01,12.05,9.48,3.87
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2026-02-01,12.14,9.58,3.91
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2026-01-01,12.34,9.76,3.92
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2025-12-01,12.35,9.74,3.84
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2025-11-01,12.5,9.86,3.84
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2025-10-01,12.46,9.78,3.8
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2025-09-01,12.27,9.68,3.67
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2025-08-01,12.24,9.6,3.6
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2025-07-01,11.36,8.97,3.39
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2025-06-01,11.52,9.13,3.31
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2025-05-01,11.14,8.85,3.13
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2025-04-01,11.45,9.07,3.1
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2025-03-01,11.52,9.23,3.15
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2025-02-01,11.33,9.12,3.18
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2025-01-01,11.52,9.27,3.19
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2024-12-01,11.42,9.25,3.16
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2024-11-01,11.65,9.41,3.13
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2024-10-01,11.44,9.2,3.05
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2024-09-01,11.12,8.99,2.98
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2024-08-01,11.46,9.24,3.07
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2024-07-01,11.35,9.24,3.08
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2024-06-01,11.18,9.15,3
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2024-05-01,11.29,9.25,3.05
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2024-04-01,10.45,8.58,2.79
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2024-03-01,11.28,9.34,3.11
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2024-02-01,11.33,9.44,3.11
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2024-01-01,11.29,9.43,3.04
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2023-12-01,11.42,9.54,3.11
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2023-11-01,11.36,9.49,2.98
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2023-10-01,11.26,9.38,3.01
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2023-09-01,10.89,9.11,2.85
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2023-08-01,11.38,9.51,3.04
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2023-07-01,11.44,9.61,3.12
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2023-06-01,11.19,9.42,3.07
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2023-05-01,10.93,9.21,2.99
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2023-04-01,11.08,9.35,3.05
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2023-03-01,11,9.35,3.04
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2023-02-01,11.17,9.54,3.15
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2023-01-01,11.02,9.46,3.2
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2022-12-01,11.14,9.58,3.23
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2022-11-01,11.29,9.74,3.24
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2022-10-01,11.05,9.54,3.11
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2022-09-01,10.61,9.22,3.08
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2022-08-01,11.14,9.7,3.38
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2022-07-01,11.17,9.7,3.23
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2022-06-01,11.11,9.75,3.26
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2022-05-01,11.1,9.78,3.28
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2022-04-01,10.77,9.54,3.32
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2022-03-01,11.07,9.88,3.41
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2022-02-01,11.11,9.97,3.46
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2022-01-01,10.9,9.85,3.48
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2021-12-01,10.65,9.65,3.4
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2021-11-01,10.67,9.7,3.42
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2021-10-01,10.68,9.7,3.32
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2021-09-01,10.39,9.44,3.24
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2021-08-01,10.45,9.52,3.24
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2021-07-01,10.64,9.71,3.25
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2021-06-01,10.62,9.74,3.27
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2021-05-01,10.3,9.46,3.16
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2021-04-01,10.5,9.67,3.21
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2021-03-01,10.29,9.51,3.11
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2021-02-01,10.43,9.69,3.19
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2021-01-01,10.56,9.85,3.28
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2020-12-01,10.18,9.48,3.12
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2020-11-01,10.43,9.71,3.1
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2020-10-01,10.31,9.57,3.03
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2020-09-01,9.75,9.08,2.85
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2020-08-01,10.35,9.63,3.04
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2020-07-01,10.35,9.63,3.02
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2020-06-01,10.28,9.59,2.97
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2020-05-01,10.36,9.65,2.94
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2020-04-01,9.98,9.27,2.8
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2020-03-01,10.2,9.44,2.82
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2020-02-01,10.29,9.56,3
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2020-01-01,10.21,9.48,2.95
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2019-12-01,10.35,9.58,2.98
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2019-11-01,10.28,9.51,2.95
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2019-10-01,10.05,9.26,2.86
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2019-09-01,9.65,8.93,2.74
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2019-08-01,10.36,9.56,2.95
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2019-07-01,10.14,9.38,2.86
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2019-06-01,10.22,9.42,2.84
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2019-05-01,10.19,9.34,2.84
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2019-04-01,9.43,8.71,2.62
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2019-03-01,10.26,9.49,2.84
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2019-02-01,10.26,9.55,2.83
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2019-01-01,10.24,9.54,2.78
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2018-12-01,10.28,9.57,2.74
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2018-11-01,10.28,9.53,2.77
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2018-10-01,10.13,9.37,2.77
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2018-09-01,10.07,9.34,2.8
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2018-08-01,9.93,9.22,2.71
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2018-07-01,10.03,9.32,2.75
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2018-06-01,9.91,9.21,2.75
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2018-05-01,9.75,9.07,2.75
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2018-04-01,9.53,8.91,2.69
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2018-03-01,9.59,9.01,2.76
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2018-02-01,9.78,9.21,2.8
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2018-01-01,9.86,9.29,2.88
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2017-12-01,9.46,8.87,2.7
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2017-11-01,9.46,8.88,2.69
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2017-10-01,9.58,8.97,2.73
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2017-09-01,9.5,8.92,2.68
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2017-08-01,9.42,8.85,2.62
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2017-07-01,9.52,8.97,2.68
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2017-06-01,9.56,9,2.71
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2017-05-01,9.57,8.95,2.66
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2017-04-01,9.17,8.61,2.51
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2017-03-01,9.54,8.97,2.61
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2017-02-01,9.22,8.7,2.47
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2017-01-01,9.11,8.59,2.38
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2016-12-01,9.26,8.72,2.42
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2016-11-01,9.58,9.02,2.49
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2016-10-01,9.56,8.97,2.5
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2016-09-01,9.56,8.98,2.54
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2016-08-01,9.79,9.19,2.58
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2016-07-01,9.47,8.86,2.45
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2016-06-01,9.55,8.97,2.47
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2016-05-01,9.79,9.23,2.57
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2016-04-01,9.37,8.86,2.48
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2016-03-01,9.42,8.95,2.43
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2016-02-01,9.66,9.16,2.47
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2016-01-01,9.8,9.26,2.48
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2015-12-01,9.41,8.84,2.42
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2015-11-01,9.47,8.89,2.43
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2015-10-01,9.37,8.76,2.43
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2015-09-01,9.46,8.85,2.42
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2015-08-01,9.54,8.9,2.48
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2015-07-01,9.82,9.14,2.59
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2015-06-01,9.58,8.93,2.5
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2015-05-01,9.92,9.27,2.57
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2015-04-01,9.92,9.29,2.52
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2015-03-01,9.34,8.8,2.34
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2015-02-01,9.65,9.13,2.48
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2015-01-01,9.67,9.08,2.45
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2014-12-01,9.58,8.91,2.43
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2014-11-01,9.63,8.96,2.52
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2014-10-01,9.74,9.04,2.61
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2014-09-01,9.25,8.62,2.55
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2014-08-01,9.43,8.75,2.69
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2014-07-01,10.24,9.5,2.99
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2014-06-01,10.22,9.49,2.96
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2014-05-01,10.27,9.57,2.96
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2014-04-01,9.77,9.11,2.81
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2014-03-01,9.9,9.24,2.84
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2014-02-01,10.15,9.5,2.88
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2014-01-01,10.14,9.48,2.9
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2013-12-01,10.21,9.48,2.91
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2013-11-01,10.12,9.41,2.86
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2013-10-01,10.26,9.49,2.9
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2013-09-01,9.84,9.14,2.76
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2013-08-01,9.75,9.05,2.72
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2013-07-01,9.97,9.28,2.76
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2013-06-01,9.92,9.26,2.73
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2013-05-01,10.01,9.41,2.76
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2013-04-01,9.61,9.05,2.65
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2013-03-01,9.45,8.94,2.56
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2013-02-01,9.42,8.93,2.55
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2013-01-01,9.62,9.12,2.57
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2012-12-01,9.42,8.92,2.49
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2012-11-01,9.51,9.01,2.44
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2012-10-01,9.48,8.94,2.46
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2012-09-01,9.26,8.72,2.34
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2012-08-01,9.27,8.73,2.31
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2012-07-01,9.18,8.74,2.3
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2012-06-01,9.29,8.85,2.39
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2012-05-01,9.29,8.83,2.43
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2012-04-01,9.51,9.03,2.54
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2012-03-01,9.33,8.94,2.48
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2012-02-01,9.66,9.28,2.58
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2012-01-01,9.45,9.08,2.48
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2011-12-01,9.42,9.05,2.5
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2011-11-01,9.48,9.11,2.54
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2011-10-01,9.54,9.16,2.6
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2011-09-01,9.27,8.91,2.52
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2011-08-01,9.55,9.16,2.7
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2011-07-01,10.58,10.21,3.09
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2011-06-01,9.88,9.5,2.89
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2011-05-01,10.03,9.69,2.89
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2011-04-01,10.64,10.31,3.1
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2011-03-01,10.27,10.01,2.88
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2011-02-01,10.96,10.71,3
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2011-01-01,11,10.79,3.07
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2010-12-01,10.48,10.29,2.91
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2010-11-01,10.61,10.47,2.91
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2010-10-01,10.65,10.51,2.95
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2010-09-01,10.41,10.3,2.79
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2010-08-01,10.48,10.4,2.76
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2010-07-01,10.36,10.33,2.69
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2010-06-01,9.95,9.96,2.58
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2010-05-01,10.69,10.74,2.77
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2010-04-01,10.74,10.83,2.89
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2010-03-01,10.65,10.84,2.84
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2010-02-01,10.97,11.18,2.93
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2010-01-01,10.81,10.98,2.91
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2009-12-01,10.67,10.76,2.82
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2009-11-01,10.3,10.39,2.73
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2009-10-01,10.42,10.54,2.8
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2009-09-01,10.67,10.82,2.83
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2009-08-01,10.94,11.05,2.85
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2009-07-01,11.41,11.59,2.93
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2009-06-01,11.33,11.63,2.87
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2009-05-01,11.43,11.84,2.79
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2009-04-01,10.66,11.08,2.54
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2009-03-01,11.08,11.64,2.67
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2009-02-01,11.48,12.1,2.8
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2009-01-01,11.73,12.37,2.99
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2008-12-01,12.43,13.02,3.21
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2008-11-01,12.19,12.77,3.13
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2008-10-01,12.61,13.14,3.42
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2008-09-01,12.3,12.82,3.46
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2008-08-01,13.52,14.09,3.8
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2008-07-01,14.43,15.17,4.28
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2008-06-01,14.96,15.91,4.45
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2008-05-01,14.53,15.48,4.3
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2008-04-01,10.55,11.31,3.01
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2008-03-01,9.29,10.11,2.65
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2008-02-01,9.4,10.27,2.61
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2008-01-01,9.23,10.05,2.46
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2007-12-01,8.38,9.13,2.15
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2007-11-01,8.58,9.4,2.19
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2007-10-01,8.29,9.1,2.07
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2007-09-01,8.07,8.87,1.97
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2007-08-01,8.14,8.91,1.93
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2007-07-01,7.74,8.53,1.82
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2007-06-01,7.41,8.26,1.77
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2007-05-01,7.59,8.51,1.9
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2007-04-01,7.67,8.6,1.88
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2007-03-01,7.59,8.55,1.81
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2007-02-01,7.58,8.57,1.8
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2007-01-01,6.83,7.69,1.62
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2006-12-01,7.03,7.9,1.67
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2006-11-01,6.65,7.47,1.55
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2006-10-01,6.51,7.3,1.52
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2006-09-01,6.49,7.23,1.49
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2006-08-01,6.84,7.56,1.56
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2006-07-01,6.69,7.4,1.51
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2006-06-01,6.86,7.59,1.53
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2006-05-01,6.61,7.33,1.48
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2006-04-01,6.58,7.29,1.44
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2006-03-01,6.72,7.49,1.44
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2006-02-01,6.76,7.57,1.44
+1f20351c-a146-496f-8b0f-04795720607e,National Average,Rice,Kg,2006-01-01,6.6,7.44,1.43
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2026-10-01,5.16,4.01,1.67
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2026-09-01,4.91,3.81,1.62
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2026-08-01,4.94,3.81,1.65
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2026-07-01,5.17,4.02,1.7
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2026-06-01,5.08,3.96,1.73
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2026-05-01,5.08,3.96,1.75
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2026-04-01,5.01,3.89,1.66
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2026-03-01,5.13,4.03,1.65
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2026-02-01,5.18,4.09,1.67
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2026-01-01,5.03,3.98,1.6
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2025-12-01,5.05,3.98,1.57
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2025-11-01,5.24,4.13,1.61
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2025-10-01,5.26,4.13,1.6
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2025-09-01,5.09,4.01,1.52
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2025-08-01,4.87,3.82,1.43
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2025-07-01,5.09,4.02,1.52
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2025-06-01,5.08,4.03,1.45
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2025-05-01,5.13,4.08,1.44
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2025-04-01,5.02,3.98,1.36
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2025-03-01,4.93,3.95,1.35
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2025-02-01,4.89,3.94,1.37
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2025-01-01,4.91,3.95,1.36
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2024-12-01,4.88,3.95,1.35
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2024-11-01,4.83,3.9,1.3
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2024-10-01,4.96,3.99,1.32
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2024-09-01,4.8,3.88,1.29
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2024-08-01,4.66,3.76,1.25
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2024-07-01,4.75,3.87,1.29
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2024-06-01,4.74,3.88,1.27
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2024-05-01,4.78,3.92,1.29
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2024-04-01,4.84,3.97,1.29
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2024-03-01,4.74,3.92,1.31
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2024-02-01,4.81,4.01,1.32
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2024-01-01,4.7,3.93,1.27
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2023-12-01,4.8,4.01,1.31
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2023-11-01,4.77,3.98,1.25
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2023-10-01,4.73,3.94,1.26
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2023-09-01,4.74,3.96,1.24
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2023-08-01,4.76,3.98,1.27
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2023-07-01,4.8,4.03,1.31
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2023-06-01,4.72,3.98,1.3
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2023-05-01,4.74,3.99,1.3
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2023-04-01,4.68,3.95,1.29
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2023-03-01,4.62,3.93,1.28
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2023-02-01,4.69,4,1.32
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2023-01-01,4.71,4.04,1.37
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2022-12-01,4.78,4.11,1.38
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2022-11-01,4.84,4.18,1.39
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2022-10-01,4.79,4.14,1.35
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2022-09-01,4.74,4.12,1.38
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2022-08-01,4.8,4.18,1.46
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2022-07-01,4.72,4.1,1.36
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2022-06-01,4.6,4.04,1.35
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2022-05-01,4.4,3.88,1.3
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2022-04-01,4.14,3.67,1.28
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2022-03-01,4.16,3.71,1.28
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2022-02-01,4.13,3.71,1.28
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2022-01-01,4.09,3.7,1.3
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2021-12-01,4.14,3.75,1.32
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2021-11-01,4.09,3.72,1.31
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2021-10-01,4.06,3.69,1.26
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2021-09-01,4.04,3.67,1.26
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2021-08-01,4.05,3.69,1.26
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2021-07-01,4.04,3.69,1.24
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2021-06-01,4.02,3.69,1.24
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2021-05-01,4.01,3.68,1.23
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2021-04-01,4,3.68,1.22
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2021-03-01,3.95,3.65,1.19
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2021-02-01,4,3.72,1.22
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2021-01-01,3.98,3.71,1.24
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2020-12-01,3.77,3.51,1.16
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2020-11-01,3.81,3.55,1.13
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2020-10-01,3.8,3.53,1.12
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2020-09-01,3.82,3.56,1.12
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2020-08-01,3.84,3.57,1.13
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2020-07-01,3.8,3.54,1.11
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2020-06-01,3.8,3.54,1.1
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2020-05-01,3.75,3.49,1.07
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2020-04-01,3.75,3.48,1.05
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2020-03-01,3.75,3.47,1.04
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2020-02-01,3.76,3.49,1.1
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2020-01-01,3.72,3.45,1.08
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2019-12-01,3.74,3.46,1.08
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2019-11-01,3.74,3.46,1.07
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2019-10-01,3.79,3.49,1.08
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2019-09-01,3.81,3.53,1.08
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2019-08-01,3.79,3.5,1.08
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2019-07-01,3.83,3.54,1.08
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2019-06-01,3.81,3.51,1.06
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2019-05-01,3.74,3.43,1.04
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2019-04-01,3.79,3.5,1.05
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2019-03-01,3.86,3.57,1.07
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2019-02-01,3.8,3.54,1.05
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2019-01-01,3.88,3.61,1.05
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2018-12-01,3.82,3.55,1.02
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2018-11-01,3.89,3.61,1.05
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2018-10-01,3.88,3.59,1.06
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2018-09-01,3.85,3.57,1.07
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2018-08-01,3.86,3.58,1.05
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2018-07-01,3.92,3.64,1.08
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2018-06-01,3.94,3.66,1.09
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2018-05-01,3.89,3.62,1.1
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2018-04-01,3.88,3.63,1.1
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2018-03-01,3.84,3.61,1.11
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2018-02-01,3.91,3.68,1.12
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2018-01-01,3.97,3.74,1.16
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2017-12-01,3.95,3.71,1.13
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2017-11-01,4.01,3.77,1.14
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2017-10-01,3.98,3.72,1.13
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2017-09-01,3.95,3.71,1.12
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2017-08-01,3.96,3.72,1.1
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2017-07-01,3.93,3.7,1.11
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2017-06-01,3.99,3.76,1.13
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2017-05-01,3.98,3.72,1.11
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2017-04-01,3.87,3.63,1.06
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2017-03-01,3.97,3.73,1.09
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2017-02-01,4.07,3.84,1.09
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2017-01-01,4.07,3.84,1.07
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2016-12-01,4.04,3.8,1.05
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2016-11-01,4.11,3.87,1.07
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2016-10-01,4.13,3.87,1.08
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2016-09-01,4.12,3.87,1.09
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2016-08-01,4.09,3.84,1.08
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2016-07-01,4.02,3.76,1.04
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2016-06-01,3.95,3.71,1.02
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2016-05-01,4.13,3.89,1.08
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2016-04-01,3.94,3.73,1.04
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2016-03-01,4.06,3.86,1.05
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2016-02-01,4.07,3.86,1.04
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2016-01-01,4.08,3.85,1.03
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2015-12-01,4.12,3.87,1.06
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2015-11-01,4.12,3.87,1.06
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2015-10-01,4.11,3.84,1.06
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2015-09-01,4.17,3.9,1.07
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2015-08-01,4.2,3.92,1.09
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2015-07-01,4.16,3.87,1.1
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2015-06-01,4.08,3.81,1.07
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2015-05-01,4.05,3.79,1.05
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2015-04-01,4,3.75,1.02
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2015-03-01,4.04,3.81,1.01
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2015-02-01,3.99,3.77,1.02
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2015-01-01,4.01,3.77,1.02
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2014-12-01,4.19,3.9,1.06
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2014-11-01,4.32,4.02,1.13
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2014-10-01,4.18,3.88,1.12
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2014-09-01,4.29,4,1.18
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2014-08-01,4.42,4.1,1.26
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2014-07-01,4.32,4.01,1.26
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2014-06-01,4.33,4.02,1.25
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2014-05-01,4.29,4,1.24
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2014-04-01,4.35,4.06,1.25
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2014-03-01,4.46,4.16,1.28
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2014-02-01,4.44,4.16,1.26
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2014-01-01,4.47,4.18,1.28
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2013-12-01,4.36,4.05,1.24
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2013-11-01,4.36,4.05,1.23
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2013-10-01,4.56,4.22,1.29
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2013-09-01,4.54,4.21,1.27
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2013-08-01,4.55,4.22,1.27
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2013-07-01,4.55,4.23,1.26
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2013-06-01,4.63,4.32,1.28
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2013-05-01,4.54,4.27,1.25
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2013-04-01,4.55,4.28,1.26
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2013-03-01,4.47,4.23,1.21
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2013-02-01,4.47,4.24,1.21
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2013-01-01,4.49,4.26,1.2
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2012-12-01,4.39,4.16,1.16
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2012-11-01,4.31,4.09,1.11
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2012-10-01,4.25,4.01,1.1
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2012-09-01,4.26,4.01,1.08
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2012-08-01,4.17,3.92,1.04
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2012-07-01,4.08,3.89,1.02
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2012-06-01,4.05,3.86,1.04
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2012-05-01,4.19,3.98,1.09
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2012-04-01,4.15,3.94,1.11
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2012-03-01,4.22,4.04,1.12
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2012-02-01,4.16,4,1.11
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2012-01-01,4.12,3.96,1.08
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2011-12-01,4.2,4.04,1.11
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2011-11-01,4.13,3.97,1.11
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2011-10-01,4.26,4.09,1.16
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2011-09-01,4.23,4.07,1.15
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2011-08-01,4.39,4.21,1.24
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2011-07-01,4.37,4.22,1.28
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2011-06-01,4.55,4.37,1.33
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2011-05-01,4.5,4.35,1.3
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2011-04-01,4.33,4.2,1.26
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2011-03-01,4.6,4.48,1.29
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2011-02-01,4.43,4.33,1.21
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2011-01-01,4.49,4.4,1.25
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2010-12-01,4.67,4.59,1.3
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2010-11-01,4.68,4.62,1.28
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2010-10-01,4.7,4.64,1.3
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2010-09-01,4.74,4.69,1.27
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2010-08-01,4.74,4.71,1.25
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2010-07-01,4.68,4.67,1.21
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2010-06-01,4.75,4.76,1.23
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2010-05-01,4.79,4.81,1.24
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2010-04-01,4.67,4.71,1.26
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2010-03-01,4.79,4.87,1.28
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2010-02-01,4.74,4.83,1.27
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2010-01-01,4.67,4.75,1.26
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2009-12-01,4.72,4.76,1.25
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2009-11-01,4.77,4.81,1.26
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2009-10-01,4.77,4.82,1.28
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2009-09-01,4.75,4.81,1.26
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2009-08-01,4.73,4.78,1.23
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2009-07-01,4.84,4.92,1.24
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2009-06-01,4.81,4.94,1.22
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2009-05-01,4.83,5,1.18
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2009-04-01,4.88,5.07,1.16
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2009-03-01,4.86,5.1,1.17
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2009-02-01,4.89,5.16,1.19
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2009-01-01,4.9,5.17,1.25
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2008-12-01,5.02,5.26,1.3
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2008-11-01,5.13,5.37,1.32
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2008-10-01,5.42,5.65,1.47
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2008-09-01,5.36,5.59,1.51
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2008-08-01,5.33,5.55,1.5
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2008-07-01,5.28,5.55,1.57
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2008-06-01,5.35,5.69,1.59
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2008-05-01,5.42,5.77,1.6
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2008-04-01,5.19,5.56,1.48
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2008-03-01,5.02,5.46,1.43
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2008-02-01,4.86,5.31,1.35
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2008-01-01,4.54,4.95,1.21
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2007-12-01,4.34,4.73,1.11
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2007-11-01,4.22,4.62,1.08
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2007-10-01,4.04,4.44,1.01
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2007-09-01,3.75,4.12,0.92
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2007-08-01,3.5,3.83,0.83
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2007-07-01,3.23,3.56,0.76
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2007-06-01,3.08,3.43,0.74
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2007-05-01,3.08,3.45,0.77
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2007-04-01,3.08,3.45,0.76
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2007-03-01,3.09,3.48,0.74
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2007-02-01,3.06,3.46,0.73
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2007-01-01,3.05,3.43,0.72
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2006-12-01,3.02,3.39,0.72
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2006-11-01,3,3.37,0.7
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2006-10-01,2.97,3.33,0.7
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2006-09-01,2.97,3.31,0.68
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2006-08-01,2.97,3.28,0.68
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2006-07-01,2.97,3.28,0.67
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2006-06-01,2.94,3.25,0.66
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2006-05-01,2.95,3.27,0.66
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2006-04-01,2.91,3.23,0.64
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2006-03-01,2.92,3.25,0.62
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2006-02-01,2.89,3.23,0.61
+325f1b32-cea7-401f-a19a-0ccd86b81b7a,National Average,Wheat (flour),Kg,2006-01-01,2.93,3.3,0.63
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2026-10-01,5.15,4,1.67
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2026-09-01,5.2,4.03,1.71
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2026-08-01,5.21,4.02,1.74
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2026-07-01,5.26,4.09,1.73
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2026-06-01,5.34,4.16,1.82
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2026-05-01,5.26,4.1,1.81
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2026-04-01,5.08,3.95,1.68
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2026-03-01,5.44,4.28,1.75
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2026-02-01,5.21,4.11,1.68
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2026-01-01,5.17,4.09,1.64
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2025-12-01,5.66,4.46,1.76
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2025-11-01,5.58,4.4,1.71
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2025-10-01,5.45,4.28,1.66
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2025-09-01,5.11,4.03,1.53
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2025-08-01,4.98,3.9,1.47
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2025-07-01,5.19,4.1,1.55
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2025-06-01,5.28,4.18,1.52
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2025-05-01,5.39,4.28,1.51
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2025-04-01,5.57,4.41,1.51
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2025-03-01,5.45,4.37,1.49
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2025-02-01,5.56,4.48,1.56
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2025-01-01,5.67,4.56,1.57
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2024-12-01,5.62,4.55,1.55
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2024-11-01,5.6,4.52,1.51
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2024-10-01,5.63,4.53,1.5
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2024-09-01,5.63,4.55,1.51
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2024-08-01,5.57,4.49,1.49
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2024-07-01,5.55,4.52,1.51
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2024-06-01,5.54,4.54,1.49
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2024-05-01,5.52,4.52,1.49
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2024-04-01,5.52,4.53,1.47
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2024-03-01,5.44,4.5,1.5
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2024-02-01,5.4,4.5,1.48
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2024-01-01,5.39,4.5,1.45
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2023-12-01,5.3,4.43,1.44
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2023-11-01,5.25,4.39,1.38
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2023-10-01,5.23,4.36,1.4
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2023-09-01,5.18,4.33,1.36
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2023-08-01,5.13,4.29,1.37
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2023-07-01,5.17,4.34,1.41
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2023-06-01,5.06,4.26,1.39
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2023-05-01,5.04,4.25,1.38
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2023-04-01,4.96,4.19,1.36
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2023-03-01,4.96,4.22,1.37
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2023-02-01,4.85,4.14,1.37
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2023-01-01,4.71,4.04,1.37
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2022-12-01,4.69,4.03,1.36
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2022-11-01,4.63,3.99,1.33
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2022-10-01,4.61,3.98,1.3
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2022-09-01,4.61,4.01,1.34
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2022-08-01,4.58,3.99,1.39
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2022-07-01,4.59,3.99,1.33
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2022-06-01,4.56,4,1.34
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2022-05-01,4.54,4,1.34
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2022-04-01,4.47,3.96,1.38
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2022-03-01,4.48,4,1.38
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2022-02-01,4.46,4,1.39
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2022-01-01,4.44,4.01,1.42
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2021-12-01,4.46,4.04,1.42
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2021-11-01,4.42,4.02,1.42
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2021-10-01,4.36,3.96,1.36
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2021-09-01,4.39,3.99,1.37
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2021-08-01,4.44,4.04,1.38
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2021-07-01,4.4,4.02,1.35
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2021-06-01,4.41,4.04,1.36
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2021-05-01,4.45,4.08,1.36
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2021-04-01,4.4,4.05,1.34
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2021-03-01,4.46,4.12,1.35
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2021-02-01,4.45,4.14,1.36
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2021-01-01,4.46,4.16,1.38
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2020-12-01,4.47,4.16,1.37
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2020-11-01,4.39,4.09,1.31
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2020-10-01,4.36,4.05,1.28
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2020-09-01,4.41,4.11,1.29
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2020-08-01,4.4,4.09,1.29
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2020-07-01,4.42,4.11,1.29
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2020-06-01,4.44,4.14,1.28
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2020-05-01,4.37,4.07,1.24
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2020-04-01,4.39,4.08,1.23
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2020-03-01,4.35,4.02,1.2
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2020-02-01,4.26,3.96,1.24
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2020-01-01,4.3,3.99,1.24
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2019-12-01,4.35,4.02,1.25
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2019-11-01,4.36,4.03,1.25
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2019-10-01,4.36,4.02,1.24
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2019-09-01,4.38,4.05,1.24
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2019-08-01,4.36,4.02,1.24
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2019-07-01,4.33,4.01,1.22
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2019-06-01,4.37,4.03,1.21
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2019-05-01,4.32,3.96,1.2
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2019-04-01,4.34,4.01,1.21
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2019-03-01,4.37,4.04,1.21
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2019-02-01,4.3,4,1.19
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2019-01-01,4.35,4.05,1.18
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2018-12-01,4.39,4.09,1.17
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2018-11-01,4.36,4.04,1.18
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2018-10-01,4.41,4.08,1.21
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2018-09-01,4.42,4.1,1.23
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2018-08-01,4.44,4.12,1.21
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2018-07-01,4.44,4.13,1.22
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2018-06-01,4.4,4.09,1.22
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2018-05-01,4.41,4.1,1.25
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2018-04-01,4.49,4.2,1.27
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2018-03-01,4.4,4.13,1.27
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2018-02-01,4.41,4.15,1.26
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2018-01-01,4.46,4.2,1.3
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2017-12-01,4.47,4.19,1.28
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2017-11-01,4.42,4.15,1.26
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2017-10-01,4.49,4.2,1.28
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2017-09-01,4.49,4.22,1.27
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2017-08-01,4.47,4.2,1.24
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2017-07-01,4.53,4.27,1.28
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2017-06-01,4.45,4.19,1.26
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2017-05-01,4.57,4.27,1.27
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2017-04-01,4.56,4.28,1.25
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2017-03-01,4.5,4.23,1.23
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2017-02-01,4.44,4.19,1.19
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2017-01-01,4.38,4.13,1.15
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2016-12-01,4.49,4.23,1.17
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2016-11-01,4.45,4.19,1.16
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2016-10-01,4.44,4.16,1.16
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2016-09-01,4.37,4.1,1.16
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2016-08-01,4.4,4.13,1.16
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2016-07-01,4.34,4.06,1.12
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2016-06-01,4.27,4.01,1.11
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2016-05-01,4.27,4.02,1.12
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2016-04-01,4.3,4.07,1.14
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2016-03-01,4.3,4.08,1.11
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2016-02-01,4.29,4.07,1.1
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2016-01-01,4.22,3.99,1.07
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2015-12-01,4.26,4,1.1
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2015-11-01,4.39,4.12,1.13
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2015-10-01,4.48,4.19,1.16
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2015-09-01,4.51,4.22,1.15
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2015-08-01,4.42,4.12,1.15
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2015-07-01,4.47,4.16,1.18
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2015-06-01,4.42,4.12,1.16
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2015-05-01,4.49,4.2,1.16
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2015-04-01,4.51,4.23,1.15
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2015-03-01,4.49,4.23,1.12
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2015-02-01,4.43,4.19,1.14
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2015-01-01,4.44,4.17,1.13
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2014-12-01,4.47,4.16,1.14
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2014-11-01,4.51,4.2,1.18
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2014-10-01,4.51,4.19,1.21
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2014-09-01,4.45,4.15,1.23
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2014-08-01,4.51,4.19,1.29
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2014-07-01,4.53,4.2,1.32
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2014-06-01,4.57,4.24,1.32
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2014-05-01,4.62,4.3,1.33
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2014-04-01,4.57,4.26,1.31
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2014-03-01,4.59,4.29,1.32
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2014-02-01,4.6,4.3,1.31
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2014-01-01,4.57,4.27,1.31
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2013-12-01,4.82,4.47,1.38
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2013-11-01,4.85,4.51,1.37
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2013-10-01,4.97,4.6,1.4
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2013-09-01,5.03,4.67,1.41
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2013-08-01,5.03,4.67,1.41
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2013-07-01,5.06,4.71,1.4
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2013-06-01,5.07,4.73,1.4
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2013-05-01,5.11,4.8,1.41
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2013-04-01,5.09,4.79,1.41
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2013-03-01,5.01,4.74,1.36
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2013-02-01,5.11,4.84,1.38
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2013-01-01,5.12,4.85,1.37
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2012-12-01,5.06,4.79,1.34
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2012-11-01,5.04,4.78,1.29
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2012-10-01,5.02,4.74,1.3
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2012-09-01,5.03,4.73,1.27
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2012-08-01,5.06,4.76,1.26
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2012-07-01,5.06,4.82,1.27
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2012-06-01,5.1,4.86,1.31
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2012-05-01,5.18,4.92,1.35
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2012-04-01,5.19,4.93,1.38
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2012-03-01,5.2,4.98,1.38
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2012-02-01,5.22,5.02,1.4
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2012-01-01,5.25,5.05,1.38
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2011-12-01,5.29,5.08,1.4
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2011-11-01,5.25,5.05,1.41
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2011-10-01,5.36,5.15,1.46
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2011-09-01,5.37,5.16,1.46
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2011-08-01,5.52,5.29,1.56
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2011-07-01,5.46,5.27,1.6
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2011-06-01,5.49,5.28,1.6
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2011-05-01,5.45,5.26,1.57
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2011-04-01,5.44,5.27,1.58
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2011-03-01,5.43,5.29,1.52
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2011-02-01,5.22,5.1,1.43
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2011-01-01,4.9,4.81,1.37
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2010-12-01,4.64,4.56,1.29
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2010-11-01,4.6,4.54,1.26
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2010-10-01,4.48,4.42,1.24
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2010-09-01,4.37,4.32,1.17
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2010-08-01,4.3,4.27,1.13
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2010-07-01,4.18,4.17,1.08
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2010-06-01,4.26,4.27,1.11
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2010-05-01,4.27,4.29,1.11
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2010-04-01,4.29,4.33,1.16
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2010-03-01,4.3,4.37,1.15
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2010-02-01,4.26,4.34,1.14
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2010-01-01,4.23,4.3,1.14
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2009-12-01,4.13,4.17,1.09
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2009-11-01,4.11,4.15,1.09
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2009-10-01,4.08,4.13,1.09
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2009-09-01,4,4.05,1.06
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2009-08-01,3.91,3.95,1.02
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2009-07-01,3.89,3.95,1
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2009-06-01,3.86,3.96,0.98
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2009-05-01,3.86,4,0.94
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2009-04-01,3.81,3.96,0.91
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2009-03-01,3.76,3.95,0.91
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2009-02-01,3.76,3.96,0.92
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2009-01-01,3.77,3.97,0.96
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2008-12-01,3.83,4.01,0.99
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2008-11-01,3.83,4.01,0.98
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2008-10-01,3.85,4.01,1.04
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2008-09-01,3.83,3.99,1.08
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2008-08-01,3.82,3.98,1.07
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2008-07-01,3.83,4.03,1.14
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2008-06-01,3.84,4.09,1.14
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2008-05-01,3.87,4.12,1.15
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2008-04-01,3.8,4.07,1.08
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2008-03-01,3.86,4.2,1.1
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2008-02-01,3.87,4.23,1.07
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2008-01-01,3.92,4.27,1.05
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2007-12-01,3.91,4.26,1
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2007-11-01,3.91,4.28,1
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2007-10-01,3.93,4.32,0.98
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2007-09-01,3.92,4.31,0.96
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2007-08-01,3.94,4.31,0.93
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2007-07-01,4,4.41,0.94
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2007-06-01,3.96,4.41,0.95
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2007-05-01,4.01,4.49,1
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2007-04-01,4.03,4.52,0.99
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2007-03-01,4.03,4.54,0.96
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2007-02-01,4.01,4.53,0.95
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2007-01-01,4.02,4.52,0.95
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2006-12-01,4,4.5,0.95
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2006-11-01,4.02,4.52,0.93
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2006-10-01,3.98,4.46,0.93
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2006-09-01,4.03,4.49,0.93
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2006-08-01,4.08,4.51,0.93
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2006-07-01,4.07,4.5,0.92
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2006-06-01,3.98,4.41,0.89
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2006-05-01,3.93,4.36,0.88
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2006-04-01,3.87,4.29,0.85
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2006-03-01,3.7,4.12,0.79
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2006-02-01,3.36,3.76,0.71
+a9ac72cb-7a19-4d44-bb7a-334c5a92348d,National Average,Sugar,Kg,2006-01-01,2.88,3.25,0.62
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2026-10-01,7.34,5.7,2.38
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2026-09-01,7.37,5.72,2.43
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2026-08-01,7.36,5.68,2.46
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2026-07-01,7.35,5.71,2.42
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2026-06-01,7.36,5.74,2.51
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2026-05-01,7.36,5.74,2.53
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2026-04-01,7.31,5.68,2.42
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2026-03-01,7.31,5.75,2.35
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2026-02-01,7.28,5.75,2.35
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2026-01-01,7.31,5.78,2.32
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2025-12-01,7.3,5.76,2.27
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2025-11-01,7.31,5.76,2.25
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2025-10-01,7.31,5.74,2.23
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2025-09-01,7.31,5.76,2.19
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2025-08-01,7.3,5.72,2.15
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2025-07-01,7.29,5.75,2.18
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2025-06-01,7.31,5.79,2.09
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2025-05-01,7.3,5.8,2.05
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2025-04-01,7.2,5.71,1.95
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2025-03-01,7.21,5.78,1.97
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2025-02-01,7.19,5.79,2.02
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2025-01-01,7.15,5.76,1.98
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2024-12-01,7.1,5.75,1.96
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2024-11-01,7.15,5.77,1.92
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2024-10-01,7.14,5.74,1.9
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2024-09-01,7.15,5.78,1.92
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2024-08-01,7.13,5.75,1.91
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2024-07-01,7.11,5.79,1.93
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2024-06-01,7.12,5.83,1.91
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2024-05-01,7.05,5.78,1.9
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2024-04-01,6.84,5.62,1.83
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2024-03-01,6.83,5.65,1.88
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2024-02-01,6.8,5.66,1.87
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2024-01-01,6.83,5.71,1.84
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2023-12-01,6.83,5.71,1.86
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2023-11-01,6.82,5.7,1.79
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2023-10-01,6.82,5.68,1.82
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2023-09-01,6.83,5.71,1.79
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2023-08-01,6.83,5.71,1.82
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2023-07-01,6.83,5.73,1.86
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2023-06-01,6.81,5.74,1.87
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2023-05-01,6.73,5.67,1.84
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2023-04-01,6.23,5.26,1.71
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2023-03-01,6.25,5.31,1.73
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2023-02-01,6.25,5.34,1.76
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2023-01-01,6.26,5.37,1.82
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2022-12-01,6.24,5.37,1.81
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2022-11-01,6.24,5.38,1.79
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2022-10-01,6.23,5.38,1.76
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2022-09-01,6.12,5.32,1.78
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2022-08-01,5.95,5.18,1.8
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2022-07-01,5.95,5.17,1.72
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2022-06-01,5.91,5.19,1.73
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2022-05-01,5.91,5.21,1.75
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2022-04-01,5.88,5.21,1.81
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2022-03-01,5.83,5.21,1.8
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2022-02-01,5.91,5.31,1.84
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2022-01-01,5.88,5.31,1.88
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2021-12-01,5.91,5.35,1.89
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2021-11-01,5.9,5.36,1.89
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2021-10-01,5.94,5.39,1.85
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2021-09-01,5.88,5.34,1.83
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2021-08-01,5.9,5.37,1.83
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2021-07-01,5.9,5.39,1.8
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2021-06-01,5.91,5.42,1.82
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2021-05-01,5.91,5.43,1.81
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2021-04-01,5.9,5.43,1.8
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2021-03-01,5.89,5.44,1.78
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2021-02-01,5.87,5.46,1.8
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2021-01-01,5.89,5.49,1.83
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2020-12-01,5.89,5.49,1.81
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2020-11-01,5.89,5.48,1.75
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2020-10-01,5.9,5.48,1.74
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2020-09-01,5.85,5.45,1.71
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2020-08-01,5.87,5.46,1.73
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2020-07-01,5.87,5.46,1.71
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2020-06-01,5.9,5.5,1.71
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2020-05-01,5.87,5.47,1.67
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2020-04-01,5.92,5.5,1.66
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2020-03-01,5.91,5.47,1.63
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2020-02-01,5.88,5.47,1.71
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2020-01-01,5.91,5.49,1.71
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2019-12-01,5.9,5.46,1.7
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2019-11-01,5.9,5.46,1.69
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2019-10-01,5.91,5.44,1.68
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2019-09-01,5.9,5.46,1.68
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2019-08-01,5.9,5.45,1.68
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2019-07-01,5.89,5.45,1.66
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2019-06-01,5.81,5.36,1.62
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2019-05-01,5.76,5.28,1.6
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2019-04-01,5.76,5.32,1.6
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2019-03-01,5.75,5.32,1.59
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2019-02-01,5.68,5.29,1.57
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2019-01-01,5.75,5.36,1.56
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2018-12-01,5.77,5.37,1.54
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2018-11-01,5.76,5.34,1.55
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2018-10-01,5.77,5.34,1.58
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2018-09-01,5.77,5.35,1.61
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2018-08-01,5.68,5.27,1.55
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2018-07-01,5.7,5.3,1.56
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2018-06-01,5.77,5.36,1.6
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2018-05-01,5.59,5.2,1.58
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2018-04-01,5.78,5.4,1.63
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2018-03-01,5.75,5.4,1.66
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2018-02-01,5.67,5.34,1.62
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2018-01-01,5.71,5.38,1.67
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2017-12-01,5.71,5.36,1.63
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2017-11-01,5.72,5.37,1.63
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2017-10-01,5.73,5.36,1.63
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2017-09-01,5.74,5.39,1.62
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2017-08-01,5.72,5.37,1.59
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2017-07-01,5.72,5.39,1.61
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2017-06-01,5.65,5.32,1.6
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2017-05-01,5.59,5.23,1.55
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2017-04-01,5.66,5.32,1.55
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2017-03-01,5.59,5.26,1.53
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2017-02-01,5.74,5.42,1.54
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2017-01-01,5.7,5.38,1.49
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2016-12-01,5.79,5.45,1.51
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2016-11-01,5.56,5.23,1.45
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2016-10-01,5.81,5.45,1.52
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2016-09-01,5.82,5.47,1.54
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2016-08-01,5.39,5.06,1.42
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2016-07-01,5.64,5.28,1.46
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2016-06-01,5.82,5.47,1.51
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2016-05-01,5.82,5.48,1.53
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2016-04-01,5.81,5.49,1.54
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2016-03-01,5.8,5.51,1.5
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2016-02-01,5.87,5.56,1.5
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2016-01-01,5.96,5.63,1.51
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2015-12-01,5.85,5.49,1.51
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2015-11-01,5.92,5.56,1.52
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2015-10-01,5.98,5.59,1.55
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2015-09-01,5.95,5.57,1.52
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2015-08-01,5.97,5.57,1.55
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2015-07-01,6.08,5.66,1.6
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2015-06-01,6.3,5.88,1.65
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2015-05-01,6.26,5.85,1.62
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2015-04-01,6.26,5.87,1.59
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2015-03-01,6.25,5.89,1.56
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2015-02-01,6.22,5.88,1.6
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2015-01-01,6.29,5.91,1.59
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2014-12-01,6.31,5.87,1.6
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2014-11-01,6.33,5.89,1.65
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2014-10-01,6.35,5.9,1.7
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2014-09-01,6.23,5.8,1.72
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2014-08-01,6.33,5.88,1.81
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2014-07-01,6.34,5.88,1.85
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2014-06-01,6.37,5.91,1.84
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2014-05-01,6.31,5.88,1.82
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2014-04-01,6.39,5.96,1.84
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2014-03-01,6.35,5.93,1.82
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2014-02-01,6.37,5.96,1.81
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2014-01-01,6.39,5.97,1.83
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2013-12-01,6.53,6.06,1.86
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2013-11-01,6.54,6.08,1.85
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2013-10-01,6.52,6.03,1.84
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2013-09-01,6.39,5.93,1.79
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2013-08-01,6.39,5.93,1.79
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2013-07-01,6.4,5.96,1.77
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2013-06-01,6.52,6.09,1.8
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2013-05-01,6.5,6.11,1.79
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2013-04-01,6.49,6.11,1.79
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2013-03-01,6.45,6.1,1.75
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2013-02-01,6.33,6,1.71
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2013-01-01,6.21,5.89,1.66
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2012-12-01,6.17,5.84,1.63
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2012-11-01,6.21,5.89,1.59
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2012-10-01,6.17,5.82,1.6
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2012-09-01,6.16,5.8,1.56
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2012-08-01,6.1,5.74,1.52
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2012-07-01,6.1,5.81,1.53
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2012-06-01,6.1,5.81,1.57
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2012-05-01,6.09,5.79,1.59
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2012-04-01,5.99,5.69,1.6
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2012-03-01,6.05,5.79,1.61
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2012-02-01,6.04,5.81,1.61
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2012-01-01,6.04,5.81,1.59
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2011-12-01,6.02,5.79,1.6
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2011-11-01,5.91,5.68,1.59
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2011-10-01,5.91,5.67,1.61
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2011-09-01,5.84,5.61,1.59
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2011-08-01,6.04,5.79,1.7
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2011-07-01,6.07,5.86,1.77
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2011-06-01,6.19,5.95,1.81
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2011-05-01,5.99,5.78,1.73
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2011-04-01,5.92,5.74,1.72
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2011-03-01,5.91,5.76,1.66
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2011-02-01,5.91,5.78,1.62
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2011-01-01,5.9,5.79,1.65
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2010-12-01,5.93,5.82,1.65
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2010-11-01,5.94,5.86,1.63
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2010-10-01,5.92,5.84,1.64
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2010-09-01,5.93,5.87,1.59
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2010-08-01,5.93,5.89,1.56
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2010-07-01,5.93,5.92,1.54
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2010-06-01,5.93,5.94,1.54
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2010-05-01,5.81,5.84,1.51
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2010-04-01,5.95,6,1.6
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2010-03-01,5.93,6.03,1.58
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2010-02-01,5.94,6.05,1.59
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2010-01-01,5.97,6.07,1.61
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2009-12-01,5.99,6.04,1.58
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2009-11-01,5.99,6.04,1.59
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2009-10-01,6.02,6.09,1.62
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2009-09-01,6.01,6.09,1.6
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2009-08-01,6,6.06,1.57
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2009-07-01,5.99,6.09,1.54
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2009-06-01,6.06,6.22,1.54
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2009-05-01,6.13,6.35,1.5
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2009-04-01,6.13,6.37,1.46
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2009-03-01,6.13,6.44,1.48
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2009-02-01,6.08,6.41,1.48
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2009-01-01,6.14,6.47,1.57
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2008-12-01,6.15,6.44,1.59
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2008-11-01,6.14,6.43,1.58
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2008-10-01,6.14,6.4,1.67
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2008-09-01,6.13,6.39,1.72
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2008-08-01,6.14,6.4,1.73
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2008-07-01,6.11,6.42,1.81
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2008-06-01,6.12,6.51,1.82
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2008-05-01,6.15,6.55,1.82
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2008-04-01,6.12,6.56,1.74
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2008-03-01,5.98,6.51,1.7
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2008-02-01,5.85,6.39,1.62
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2008-01-01,5.85,6.37,1.56
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2007-12-01,5.85,6.37,1.5
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2007-11-01,5.77,6.32,1.47
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2007-10-01,5.51,6.05,1.37
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2007-09-01,5.5,6.05,1.35
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2007-08-01,5.4,5.91,1.28
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2007-07-01,5.29,5.83,1.24
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2007-06-01,5.32,5.93,1.27
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2007-05-01,5.3,5.94,1.32
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2007-04-01,5.27,5.91,1.3
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2007-03-01,5.27,5.94,1.25
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2007-02-01,5.27,5.96,1.25
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2007-01-01,5.27,5.93,1.25
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2006-12-01,5.25,5.9,1.25
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2006-11-01,5.25,5.9,1.22
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2006-10-01,5.25,5.88,1.23
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2006-09-01,5.25,5.85,1.21
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2006-08-01,5.22,5.77,1.19
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2006-07-01,5.16,5.7,1.16
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2006-06-01,5.17,5.72,1.16
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2006-05-01,5.17,5.73,1.16
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2006-04-01,5.17,5.73,1.13
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2006-03-01,5.12,5.71,1.09
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2006-02-01,5.13,5.74,1.09
+ee58084a-9cb3-4445-a82a-c987ba3bcd4b,National Average,Milk (pasteurised),Liter,2006-01-01,5.11,5.76,1.11

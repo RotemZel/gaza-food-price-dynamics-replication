@@ -1,0 +1,11 @@
+category,pbs_code,pbs,wfp,fpma,il,commodity,origin
+cereals and tubers,,,Bread,Bread (white),,bread,local
+"meat, fish and eggs",,,Chicken meat,Chicken meat,,chicken_meat,local
+milk and dairy,11410101,Pasteurized milk 3% fat carton - Tnuva - Israel,Milk (pasteurized),"Milk (pasteurized, imported)",Milk (pasteurised),milk,imported
+oil and fats,,,Oil (olive),Olive oil,,olive_oil,local
+cereals and tubers,11100105,Pioneer long grain basmati rice 1 kg,Rice (long grain),"Rice (long grain, imported)",Rice,rice_long,imported
+cereals and tubers,11100104,"Sun White short grain rice, Australia","Rice (small grain, imported)","Rice (short grain, imported)",,rice_small,imported
+cereals and tubers,11101101,Coarse semolina type “A” - Haifa semolina - Israel,Semolina,Semolina (imported),,semolina,imported
+miscellaneous food,11800101,Pure white sugar,Sugar,"Sugar (white, imported)",Sugar,sugar,imported
+cereals and tubers,11100201,Haifa flour - premium white - Israeli,Wheat flour,"Wheat (flour, imported)",Wheat (flour),wheat_flour,imported
+,72200102,Unleaded 95 gasoline - Israel,Fuel (petrol-gasoline),,,energy,non-food
